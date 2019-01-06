@@ -1,19 +1,19 @@
 # 案例
 
-句子：
-Hello World Bye World
+句子：<br/>
+Hello World Bye World<br/>
 Hello Hadoop Goodbye Hadoop 
 
-输出的结果：
-Bye 1
-Goodbye 1
-Hadoop 2
-Hello 2
+输出的结果：<br/>
+Bye 1<br/>
+Goodbye 1<br/>
+Hadoop 2<br/>
+Hello 2<br/>
 World 2
 
 # 导入库
 
-share/hadoop/mapreducehadoop-common-xx.jar, 
+share/hadoop/mapreducehadoop-common-xx.jar, <br/>
 share/hadoop/common/hadoop-mapreduce-client-core-xx.jar
 
 # MapReduce
@@ -131,4 +131,4 @@ World	2
 
 
 
-完整代码见 [WordCountDemo
+完整代码见 [WordCountDemo](https://github.com/KokutouDa/BigDataDemo/blob/master/src/com/kokutouda/wordcount/WordCountDemo.java)
